@@ -8,7 +8,7 @@
 		<version>3.5.7</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.telusko</groupId>
+	<groupId>com.gp</groupId>
 	<artifactId>spring-sec-demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring-sec-demo</name>
